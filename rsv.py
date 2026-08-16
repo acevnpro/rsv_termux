@@ -94,7 +94,8 @@ def download_and_replace(selected_key):
     confirm = input(f"\n{C.Y}Bạn có muốn tải và cài đặt file Python phiên bản này không? (y/n): {C.E}").strip().lower()
     if confirm != 'y':
         p_err("Đã hủy thao tác ghi đè file.")
-        return
+        wait()
+        return False
 
     url = BASE_URL + selected_file
     current_script = os.path.realpath(__file__)
@@ -113,6 +114,8 @@ def download_and_replace(selected_key):
 
     except Exception as e:
         p_err(f"Lỗi trong quá trình tải hoặc cập nhật: {e}")
+        wait()
+        return False
 
 def update_self():
     p_h("CẬP NHẬT RSV.PY")
@@ -121,6 +124,7 @@ def update_self():
     confirm = input(f"\n{C.Y}Bạn có muốn cập nhật rsv.py lên bản mới nhất không? (y/n): {C.E}").strip().lower()
     if confirm != 'y':
         p_err("Đã hủy thao tác cập nhật.")
+        wait()
         return
 
     url = BASE_URL + "rsv.py"
@@ -152,9 +156,8 @@ def main():
 ==========================================
         RSV TERMUX - RUN SERVER MANAGER
 =========================================={C.E}
- {C.G}Chọn phiên bản Python và SRC bạn muốn tải
- và cài đặt để thay thế cho 'rsv.py' hiện tại.
- {C.E}
+ {C.G}Chọn phiên bản Python bạn muốn tải và cài đặt
+ để thay thế cho 'rsv.py' hiện tại.{C.E}
 ------------------------------------------""")
         for key, val in VERSIONS.items():
             print(f" [{C.Y}{key}{C.E}] {val['name']}")
@@ -167,8 +170,9 @@ def main():
         choice_upper = choice.upper()
 
         if choice in VERSIONS:
-            download_and_replace(choice)
-            break
+            success = download_and_replace(choice)
+            if success:
+                break
         elif choice_upper == "U":
             update_self()
         elif choice == "0":
