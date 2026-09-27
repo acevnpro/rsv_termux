@@ -68,6 +68,8 @@ add_ver(7, "nro4.py (bản mod cắt giảm nhiệm vụ - có thể lỗi)", "n
 add_ver(8, "avt.py (Avata Tea)", "avt.py",
         "https://drive.google.com/file/d/1VJfaGOgUzBdT5vAOuXDl8QzRSQxQRO3s/view?usp=sharing",
         "https://drive.google.com/file/d/1B9cx3X4gWMOvIWwJPNP18ITr_vyN6blO/view?usp=sharing")
+add_ver(9, "nro6.py (là bản nâng cấp của nro4 có panel web của henio)", "nro6.py",
+        "https://drive.usercontent.google.com/download?id=1kahsNgga4pH0gzFlMtAbvf45Np82Ex1I&export=download&authuser=0")
 
 # Ví dụ nhân bản bản 8: Chỉ cần bỏ comment dòng dưới và sửa thông tin
 # add_ver(8, "nro6.py (bản thử nghiệm)", "nro6.py", "LINK_DRIVE_SRC_HERE")
