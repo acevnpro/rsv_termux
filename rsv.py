@@ -72,6 +72,11 @@ add_ver(8, "avt.py (Avata Tea)", "avt.py",
 add_ver(9, "nro6.py (là bản nâng cấp của nro4 có panel web của henio)", "nro6.py",
         "https://drive.usercontent.google.com/download?id=1kahsNgga4pH0gzFlMtAbvf45Np82Ex1I&export=download&authuser=0")
 
+add_ver(10, "nro4_v2.py (là bản nro4 có thêm hệ thống taiscale dể chơi online )", "nro4v2.py",
+        "https://drive.google.com/file/d/1ljDh5OeSz0VxyeC8qxeuXkZVSc0Ti2ck/view?usp=sharing")
+
+
+
 # Ví dụ nhân bản bản 8: Chỉ cần bỏ comment dòng dưới và sửa thông tin
 # add_ver(8, "nro6.py (bản thử nghiệm)", "nro6.py", "LINK_DRIVE_SRC_HERE")
 
